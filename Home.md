@@ -1,0 +1,1 @@
+Ya he podido probar la fpga en algunos de mis proyectos del tutorial, estoy familiarizandome con la electronica digital con las aportaciones de Ismael, ya tengo instalada la nueva ide de icestudio y sigo en el camino de las fpga's.
